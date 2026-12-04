@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ShenaiSDK",
-            url: "https://packages.shen.ai/shenai-sdk/releases/v3.2.0/ios/ShenaiSDK.xcframework.zip",
-            checksum: "5c000ed25267ca71e4bf319dba136b3b336cc2132400d59c9b2acd5faf7bdaf7"
+            url: "https://packages.shen.ai/shenai-sdk/releases/v3.2.1/ios/ShenaiSDK.xcframework.zip",
+            checksum: "343f62f59b47193eb271fd61f36b57bd0252834712f537ca11380573a2d52615"
         )
     ]
 )
